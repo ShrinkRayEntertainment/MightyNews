@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 3,
-  "saleActive": false,
+  "schemaVersion": 4,
+  "saleActive": true,
   "discountFraction": 0.5
 }
